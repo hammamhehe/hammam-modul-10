@@ -1,0 +1,31 @@
+body {
+  background-color: #d9d9d9; 
+}
+.box {
+  background-color: transparent;
+}
+.header-row {
+  background-color: #808080;
+  color: white;
+  border-radius: 4px;
+}
+.content-box {
+  background-color: #808080;
+  padding: 10px;
+  border-radius: 4px;
+}
+label {
+  font-weight: bold;
+  color: white;
+  text-transform: uppercase;
+}
+textarea.area {
+  width: 100%;
+  height: 70px;
+  resize: none;
+}
+.footer {
+  background-color: #808080;
+  color: white;
+  border-radius: 4px;
+}

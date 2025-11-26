@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tampilan Menu Belajar</title>
+  <style>
+
+
+    /* Grid Materi */
+    .subjects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .subject-thumbnail {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .subject-thumbnail:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 15px rgba(0,0,0,0.15);
+    }
+
+    .subject-thumbnail img {
+      width: 100%;
+      height: 140px;
+      object-fit: cover;
+    }
+
+    .subject-thumbnail h4 {
+      margin: 15px 0 10px;
+      color: #1e293b;
+    }
+
+    .btn-view-material {
+      display: inline-block;
+      background: #2563eb;
+      color: white;
+      text-decoration: none;
+      padding: 8px 14px;
+      border-radius: 8px;
+      margin-bottom: 15px;
+      transition: background 0.3s ease;
+    }
+
+    .btn-view-material:hover {
+      background: #1d4ed8;
+    }
+
+  </style>
+</head>
+<body>
+
+
+  <!-- Daftar Mata Pelajaran -->
+  <div class="subjects-grid">
+    <div class="subject-thumbnail">
+      <img src="MATH.png" alt="Matematika">
+      <h4>Matematika</h4>
+      <a href="#" class="btn-view-material">Lihat Materi</a>
+    </div>
+
+    <div class="subject-thumbnail">
+      <img src="https://via.placeholder.com/200x150?text=Biologi" alt="Biologi">
+      <h4>Biologi</h4>
+      <a href="#" class="btn-view-material">Lihat Materi</a>
+    </div>
+
+    <div class="subject-thumbnail">
+      <img src="https://via.placeholder.com/200x150?text=Kimia" alt="Kimia">
+      <h4>Kimia</h4>
+      <a href="#" class="btn-view-material">Lihat Materi</a>
+    </div>
+
+    <div class="subject-thumbnail">
+      <img src="https://via.placeholder.com/200x150?text=Fisika" alt="Fisika">
+      <h4>Fisika</h4>
+      <a href="#" class="btn-view-material">Lihat Materi</a>
+    </div>
+  </div>
+
+</body>
+</html>

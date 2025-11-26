@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>menggunakan media query</title>
+        <meta name="viewport" content="width-device-width, initial-scale=1.0">
+        <style>
+            .smartphone{
+                display: none;
+            }
+
+            @media only screen and (max-width: 428px){
+                body{
+                    background-color: yellow;
+                }
+                .smartphone{
+                    display: block;
+                }
+                .smartphone img{
+                    width: 300px;
+                    
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <h3>menggunakan media query 3</h3>
+        <div class="smartphone">
+            <h2>terdeteksi ukuran smartphone</h2>
+            <img src="logo.png" alt="" srcset="">
+        
+            
+        </div>
+    </body>
+</html>
